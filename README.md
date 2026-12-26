@@ -1,18 +1,11 @@
-# Pharmacy Night Shift — Atmospheric Retail Horror Simulation
+# Pharmacy Night Shift
 
-[![Play on itch.io](https://img.shields.io/badge/Play-itch.io-FA5C5C?style=for-the-badge&logo=itch.io&logoColor=white)](https://yassir001.itch.io/pharmacy-night-shift)
-[![Engine](https://img.shields.io/badge/Engine-Unity%206-black?style=for-the-badge&logo=unity&logoColor=white)](https://unity.com/)
-[![Render Pipeline](https://img.shields.io/badge/Pipeline-Universal%20RP%20(URP)-blue?style=for-the-badge)](https://unity.com/srp/universal-render-pipeline)
-[![Genre](https://img.shields.io/badge/Genre-Simulation%20%2F%20Psychological%20Horror-darkgreen?style=for-the-badge)](https://yassir001.itch.io/pharmacy-night-shift)
+A first-person retail horror simulation developed in Unity 6.
 
-> *"Working the graveyard shift alone at a 24-hour pharmacy. Check prescriptions, restock medicine shelves, and attend to late-night customers whose requests become increasingly unsettling."*
+- Prescription checks and stock matching
+- Customer encounters, store maintenance and narrative progression
 
-**Pharmacy Night Shift** is a first-person atmospheric psychological horror simulation developed in Unity 6. Players assume the role of a lone night-shift pharmacist balancing retail duties—prescription verification, store cleaning, and stock management—while navigating eerie customer encounters and unsettling nighttime events.
-
-🎮 **[Play on itch.io](https://yassir001.itch.io/pharmacy-night-shift)**  
-📁 **[View on Portfolio](https://yessirdev.vercel.app)**
-
----
+[Play on itch.io](https://yassir001.itch.io/pharmacy-night-shift)
 
 ## 💊 Core Gameplay Systems
 
@@ -77,5 +70,5 @@ Assets/Scripts/
 
 ## 👨‍💻 Author
 
-**Yassir ESSABAHY** — Solo Game Developer & Technical Artist  
-* Portfolio: [yessirdev.vercel.app](https://yessirdev.vercel.app) | itch.io: [yassir001.itch.io](https://yassir001.itch.io/) | Instagram: [@thats_yessir](https://www.instagram.com/thats_yessir)
+**Yassir ESSABAHY** - Solo Game Developer & Technical Artist  
+* Portfolio: [yassir-essabbahy.cv](https://yassir-essabbahy.cv) | itch.io: [yassir001.itch.io](https://yassir001.itch.io/) | Instagram: [@thats_yessir](https://www.instagram.com/thats_yessir)
